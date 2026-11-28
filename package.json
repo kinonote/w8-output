@@ -1,0 +1,25 @@
+{
+  "name": "w8-output",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kinonote/w8-output.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kinonote/w8-output/issues"
+  },
+  "homepage": "https://github.com/kinonote/w8-output#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
